@@ -5,23 +5,20 @@ This conceptual reference pattern distinguishes Medha's task-aware model selecti
 ## Conceptual Flow
 
 1. Medha identifies task requirements.
-2. MedhaOS evaluates the approved model catalog or model paths.
-3. MedhaOS applies data classification and policy constraints.
-4. A permitted route is selected.
-5. Medha performs reasoning through the permitted route.
-6. MedhaOS evaluates output policy.
-7. Traceability records the model-path decision.
+2. MedhaOS establishes the permitted model-path set.
+3. Medha selects within that permitted set.
+4. Medha reasons through the selected path.
+5. MedhaOS evaluates output policy.
+6. Traceability records the model-path decision.
 
 ```mermaid
 flowchart TD
   Task["Task requirements from Medha"] --> Policy["MedhaOS model-path policy"]
-  Policy --> DataClass["Data classification and boundary checks"]
-  DataClass --> Route{"Route permitted?"}
-  Route -->|Yes| Reason["Medha reasoning through permitted path"]
-  Route -->|No| Deny["Deny, fallback or escalate"]
-  Reason --> Output["Output policy evaluation"]
+  Policy --> Permitted["Permitted model-path set"]
+  Permitted --> Select["Medha selects within permitted set"]
+  Select --> Reason["Medha reasons through selected path"]
+  Reason --> Output["MedhaOS output policy evaluation"]
   Output --> Trace["Traceability evidence"]
-  Deny --> Trace
 ```
 
 ## Governance Considerations

@@ -21,12 +21,12 @@ MedhaOS provides the governance and operational control layer in the Sastra prod
 
 Medha may recommend or propose an action. MedhaOS evaluates identity, role, tenant, policy and approval requirements. An accountable person may approve, edit or reject sensitive actions. The connected enterprise application or SastraPDF performs the actual operation, while MedhaOS provides control and evidence boundaries around it.
 
-## Governance Capability Summary
+## Governance Capability and Design Areas
 
 - Identity-aware AI access
 - Role-based access control (RBAC)
 - Tenant and workspace isolation
-- Policy enforcement
+- Policy evaluation and enforcement boundaries
 - Approval-controlled workflows
 - Privacy and sensitive-data controls
 - Auditability and decision evidence

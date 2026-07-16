@@ -28,6 +28,10 @@ Identity alone is not enough. Requests should also carry resource scope and acti
 
 Least-privilege access means the workflow exposes only the data, context, model paths and actions needed for the task. MedhaOS is designed to support least-privilege evaluation around AI-assisted work.
 
+## Zero Trust
+
+Zero Trust treats every AI-assisted request as requiring evaluation of identity, tenant, resource, intended action and policy context. Network location alone should not establish trust. This is an architectural principle, not a certification claim.
+
 ## Authentication, Authorization And Execution
 
 Authentication confirms identity. Authorization evaluates what that identity can access or request. Execution is the actual operation performed by a connected enterprise system or SastraPDF after the applicable controls are satisfied.

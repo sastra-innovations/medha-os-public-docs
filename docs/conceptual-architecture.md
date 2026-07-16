@@ -21,12 +21,13 @@ flowchart TD
   Policy --> Boundaries["Permitted context and model-path boundaries"]
   Boundaries --> Medha["Medha reasoning"]
   Medha --> Proposal["Response or proposed action"]
-  Proposal --> Decision{"Approval required?"}
-  Decision -->|No| Execute["Connected system or SastraPDF executes"]
-  Decision -->|Yes| Human["Accountable human review"]
-  Human --> Execute
-  Execute --> Evidence["Audit and observability evidence"]
-  Decision -->|Deny or escalate| Evidence
+  Proposal --> Decision{"MedhaOS control decision"}
+  Decision -->|Allow| Execute["Connected system or SastraPDF executes"]
+  Decision -->|Approval required| Human{"Reviewer decision"}
+  Decision -->|Deny or escalate| Evidence["Audit and observability evidence"]
+  Human -->|Approve or edit| Execute
+  Human -->|Reject or escalate| Evidence
+  Execute --> Evidence
 ```
 
 The diagram is conceptual and vendor-neutral. It does not describe actual infrastructure topology, ports, hostnames, private endpoints, credentials, storage schemas or proprietary control internals.

@@ -26,7 +26,8 @@ flowchart TD
   MedhaOS --> Human{"Human approval required?"}
   Human -->|Yes| Review["Reviewer approves, edits or rejects"]
   Human -->|No| Execute["Connected system executes approved operation"]
-  Review --> Execute
+  Review -->|Approve or edit| Execute
+  Review -->|Reject or escalate| Evidence
   Execute --> Evidence["Audit and operational evidence"]
   Escalate --> Evidence
 ```
