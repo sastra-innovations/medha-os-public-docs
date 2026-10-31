@@ -8,7 +8,12 @@ MedhaOS is Sastra Innovations' enterprise AI governance and control layer for id
 
 ## Is MedhaOS The Same As Medha?
 
-No. Medha provides reasoning, retrieval, persistent context, semantic caching, task-aware model routing and workflow intelligence. MedhaOS provides governance and control boundaries such as identity, RBAC, tenant isolation, policy evaluation, approvals, auditability and observability.
+No. Medha provides reasoning, retrieval, persistent context, semantic caching,
+task-aware model routing and workflow intelligence. Foundation services retain
+identity, RBAC/access, tenancy, policy, privacy and Audit authority. MedhaOS
+provides the AI governance and control envelope—permits, budgets, approved
+routes, approval routing, fencing, promotion and rollback—using those current
+authorities.
 
 ## Is MedhaOS A Chatbot?
 
@@ -16,7 +21,10 @@ No. MedhaOS is not positioned as a conversational assistant. It is a governance 
 
 ## Does MedhaOS Perform AI Reasoning?
 
-MedhaOS is not the reasoning engine. Medha performs reasoning-oriented tasks, while MedhaOS governs identity, policy, approval, model-path and evidence boundaries around AI-assisted workflows.
+MedhaOS is not the reasoning engine. Medha performs reasoning-oriented tasks,
+while canonical Foundation services retain identity, access, tenancy, policy,
+privacy and Audit authority. MedhaOS governs the AI permit, model-path,
+approval and evidence envelope from those current authorities.
 
 ## What Does Identity-Aware AI Mean?
 
@@ -28,7 +36,11 @@ RBAC maps roles to permitted resources and actions. In an AI workflow, RBAC can 
 
 ## How Does MedhaOS Support Tenant Isolation?
 
-MedhaOS is designed to support tenant, workspace and operating-domain boundaries by scoping data, context, memory, policy and evidence to the applicable tenant. The strength of isolation depends on product controls, integration design, deployment architecture and validation.
+Tenancy remains the canonical authority for placement and isolation. MedhaOS is
+designed to fence the resulting AI route so data, context, memory, scope-local
+intelligence candidates and governance history remain bound to the applicable
+tenant or workspace. The strength of isolation depends on product controls,
+integration design, deployment architecture and validation.
 
 ## Does MedhaOS Make An Organization Compliant?
 

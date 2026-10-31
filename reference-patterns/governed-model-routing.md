@@ -8,16 +8,17 @@ This conceptual reference pattern distinguishes Medha's task-aware model selecti
 2. MedhaOS establishes the permitted model-path set.
 3. Medha selects within that permitted set.
 4. Medha reasons through the selected path.
-5. MedhaOS evaluates output policy.
+5. MedhaOS evaluates the AI output/action envelope from current Foundation
+   authority.
 6. Traceability records the model-path decision.
 
 ```mermaid
 flowchart TD
-  Task["Task requirements from Medha"] --> Policy["MedhaOS model-path policy"]
+  Task["Task requirements from Medha"] --> Policy["Foundation policy + MedhaOS model-path envelope"]
   Policy --> Permitted["Permitted model-path set"]
   Permitted --> Select["Medha selects within permitted set"]
   Select --> Reason["Medha reasons through selected path"]
-  Reason --> Output["MedhaOS output policy evaluation"]
+  Reason --> Output["MedhaOS AI output/action envelope"]
   Output --> Trace["Traceability evidence"]
 ```
 

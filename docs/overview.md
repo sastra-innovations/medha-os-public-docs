@@ -19,14 +19,22 @@ MedhaOS addresses these governance questions at the workflow boundary.
 
 Governed AI workflows need identity and authority before execution. The requester's role, tenant, policy scope and intended action determine what context can be retrieved, which model paths are permitted and whether a human approval step is required.
 
-MedhaOS is designed to make those control decisions explicit. It does not replace business ownership; it helps route AI-assisted work through identity-aware, policy-controlled and observable boundaries.
+MedhaOS is designed to make the AI control envelope explicit. It consumes the
+current decisions of the canonical Foundation authorities—Identity, Action
+Access, Tenancy, Policy, Privacy, Licensed Entitlements and Audit—rather than
+recreating their records or authority. It does not replace business ownership;
+it helps route AI-assisted work through identity-aware, policy-controlled and
+observable boundaries.
 
 ## Position In The Sastra Stack
 
 MedhaOS sits between AI reasoning and enterprise execution:
 
 - [Medha](https://github.com/sastra-innovations/medha-public-docs) provides reasoning, retrieval, context assembly, task-aware model routing and recommendations.
-- MedhaOS governs identity, permissions, policy, approval, model-path constraints, auditability and observability.
+- MedhaOS governs the AI permit, budget, model-path, approval, promotion,
+  rollback and evidence-envelope decisions that consume current Foundation
+  authority. Audit independently preserves immutable attributable receipts;
+  operational telemetry remains separate from audit evidence.
 - [SastraPDF](https://sastra.io/products/sastrapdf) provides document intelligence and document workflow actions.
 - Connected enterprise systems remain systems of record and execution surfaces.
 

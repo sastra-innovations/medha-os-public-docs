@@ -16,15 +16,28 @@ Privacy controls may include conceptual patterns such as:
 
 - Request and response boundary checks.
 - Context minimization.
-- De-identification or tokenization where appropriate.
-- Rehydration only within authorized boundaries.
+- For any approved external-intelligence route, classification and minimisation
+  before egress, with redaction, generalisation, tokenisation or
+  pseudonymisation when current authority requires it.
+- A purpose-scoped reversible mapping kept only in the originating custody
+  boundary; no external provider receives the mapping or a right to reuse the
+  protected source.
+- Validation or quarantine of every returned external result, a fresh authority
+  check, and controlled rehydration only inside the original boundary.
 - Retention and deletion policies aligned to enterprise requirements.
 
 The details depend on organization policy, deployment design and validation.
 
 ## Edge Guard Boundary
 
-Edge Guard may be described publicly as a Sastra architectural boundary for classifying, minimizing or protecting sensitive data before model interaction. This repository does not publish Edge Guard algorithms, detection rules, token formats, rehydration mechanisms, security configuration or internal service topology.
+EdgeGuard is the Sastra architectural boundary for classifying, minimising and
+protecting sensitive data before it crosses an approved model or tool boundary.
+It does not turn an earlier retrieval, a token, a provider response, or a
+cached representation into continuing permission. Revocation, purpose
+restriction, tenant or Space change, expiry, or failed step-up fences the next
+use. This repository does not publish EdgeGuard algorithms, detection rules,
+token formats, rehydration mechanisms, security configuration or internal
+service topology.
 
 ## Private And Hybrid Considerations
 

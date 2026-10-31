@@ -4,24 +4,32 @@ This conceptual reference pattern describes governance across enterprise-control
 
 ## Conceptual Flow
 
-1. Establish the enterprise-controlled boundary.
-2. Classify sensitive data.
+1. Establish the enterprise-controlled custody boundary and current Foundation authority.
+2. Classify and minimise sensitive data.
 3. Evaluate approved private or external model paths.
-4. Medha reasons inside the permitted path.
-5. MedhaOS governs identity, policy, approval and evidence.
-6. Human approval is requested where required.
-7. A connected system performs the approved operation.
-8. Audit and operational evidence is recorded.
+4. For an approved external path, EdgeGuard creates the required redacted,
+   generalised, tokenised or pseudonymised representation and retains any
+   reversible mapping only in the origin boundary.
+5. Medha reasons inside the permitted path.
+6. Validate or quarantine the external result; re-evaluate current authority
+   before controlled rehydration inside the origin boundary.
+7. MedhaOS governs the AI permit, policy and approval envelope.
+8. A connected system performs the independently approved operation.
+9. Audit receipts, MedhaOS governance history and operational telemetry remain
+   distinct.
 
 ```mermaid
 flowchart TD
   Boundary["Enterprise-controlled boundary"] --> Classify["Sensitive-data classification"]
-  Classify --> Path{"Approved model path?"}
+  Classify --> Transform["EdgeGuard minimises and transforms external representation"]
+  Transform --> Path{"Approved model path?"}
   Path -->|Private| Private["Private model or service path"]
   Path -->|Approved external| External["Approved external path"]
   Path -->|Not permitted| Escalate["Deny or escalate"]
   Private --> Medha["Medha reasoning"]
-  External --> Medha
+  External --> Validate["Validate or quarantine returned result"]
+  Validate --> Recheck["Re-evaluate authority and rehydrate only in origin"]
+  Recheck --> Medha
   Medha --> MedhaOS["MedhaOS policy, approval and evidence"]
   MedhaOS --> Human{"Human approval required?"}
   Human -->|Yes| Review["Reviewer approves, edits or rejects"]
@@ -35,7 +43,9 @@ flowchart TD
 ## Governance Considerations
 
 - Data residency and sovereignty requirements may affect permitted paths.
-- Sensitive data should be minimized and scoped before model interaction.
+- Sensitive data should be minimized and scoped before model interaction; an
+  external route must not receive source access, a reversible mapping, or a
+  standing right to retained customer material.
 - Approval and evidence requirements should remain consistent across boundaries.
 - Actual architecture depends on enterprise validation and deployment design.
 

@@ -6,7 +6,8 @@ This conceptual reference pattern shows how a proposed AI-assisted action can pa
 
 1. A request or workflow event occurs.
 2. Medha proposes an action.
-3. MedhaOS evaluates identity, tenant and policy.
+3. Foundation authorities establish current identity, access, tenancy and
+   policy; MedhaOS evaluates the resulting AI execution envelope.
 4. MedhaOS creates an approval request when required.
 5. A human approves, edits or rejects the proposed action.
 6. A connected system or SastraPDF performs the approved action.
@@ -15,7 +16,7 @@ This conceptual reference pattern shows how a proposed AI-assisted action can pa
 ```mermaid
 flowchart TD
   Event["Request or workflow event"] --> Medha["Medha proposes action"]
-  Medha --> Control["MedhaOS identity, tenant and policy evaluation"]
+  Medha --> Control["Foundation authority references + MedhaOS AI envelope"]
   Control --> Decision{"Approval required?"}
   Decision -->|Yes| Human["Human approves, edits or rejects"]
   Decision -->|No| Execute["Connected system or SastraPDF performs action"]
@@ -33,7 +34,10 @@ flowchart TD
 
 ## Product Boundaries
 
-Medha proposes the action. MedhaOS controls identity, policy, approval and evidence boundaries. SastraPDF or a connected enterprise system performs the approved operation.
+Medha proposes the action. Foundation services retain identity, access, tenancy,
+policy, privacy and Audit authority; MedhaOS controls the resulting AI permit,
+approval and governance-evidence envelope. SastraPDF or a connected enterprise
+system independently performs the approved operation.
 
 ## Related Documentation
 

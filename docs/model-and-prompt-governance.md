@@ -18,6 +18,13 @@ This repository does not claim automated prompt safety guarantees or universal m
 
 Different data classes may require different model-path permissions. For example, public content, internal business documents and sensitive personal data may have different routing and approval requirements.
 
+For an approved external path, EdgeGuard prepares the minimum permitted
+representation and applies redaction, generalisation, tokenisation or
+pseudonymisation when required by current authority. The external route never
+receives a standing right to the protected source, and its result is validated
+before any current-authority re-evaluation and controlled rehydration inside
+the originating boundary.
+
 ## Evidence And Observability
 
 Model-path decisions and prompt-template versions may need to appear in audit and observability records so reviewers can understand which boundary applied to a workflow.

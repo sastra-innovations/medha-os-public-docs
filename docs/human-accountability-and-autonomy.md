@@ -1,6 +1,9 @@
 # Human Accountability And Autonomy
 
-MedhaOS supports a governance view of autonomy: AI assistance should operate inside identity, policy, approval and evidence boundaries. It should not be presented as unrestricted autonomous execution.
+MedhaOS supports a governance view of autonomy: AI assistance should operate
+inside the current identity, access, tenancy, policy, privacy and evidence
+boundaries supplied by their canonical authorities. It should not be presented
+as unrestricted autonomous execution.
 
 ## Human Accountability
 
@@ -14,7 +17,7 @@ An autonomy ladder can be useful as a reference model:
 | --- | --- | --- |
 | Assistive | AI provides information or suggestions. | User remains in direct control. |
 | Draft action | AI prepares a proposed step. | Human reviews before execution. |
-| Approval-controlled action | AI proposal proceeds after policy and approval checks. | MedhaOS records decision evidence. |
+| Approval-controlled action | AI proposal proceeds after current policy and approval checks. | MedhaOS records governance history; Audit independently preserves the attributable receipt. |
 | Bounded autonomy | Repeated low-risk actions may proceed inside defined limits. | Authority is constrained, observable and revocable. |
 
 This table is a governance reference model, not a claim that every level is implemented.

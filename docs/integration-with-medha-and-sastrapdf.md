@@ -7,7 +7,7 @@ MedhaOS can work with Medha, SastraPDF and connected enterprise applications to 
 ```mermaid
 flowchart LR
   Medha["Medha: reasoning, retrieval and recommendations"]
-  MedhaOS["MedhaOS: identity, policy, approvals and evidence"]
+  MedhaOS["Foundation authority references + MedhaOS AI envelope"]
   SastraPDF["SastraPDF: document intelligence and document actions"]
   Systems["Enterprise systems: records and operations"]
 
@@ -22,12 +22,17 @@ The diagram is conceptual. It shows responsibility boundaries, not internal topo
 
 ## Governed Document-Heavy Workflows
 
-A document-heavy workflow may involve SastraPDF extracting and processing document context, Medha reasoning over permitted knowledge and MedhaOS governing identity, policy, model paths, approvals and evidence.
+A document-heavy workflow may involve SastraPDF extracting and processing
+document context, Medha reasoning over permitted knowledge, canonical
+Foundation services determining current identity/access/tenancy/policy/privacy,
+and MedhaOS governing the resulting AI model-path, permit, approval and
+governance-evidence envelope.
 
 For example:
 
 1. A user requests a document review workflow.
-2. MedhaOS establishes identity, tenant and policy boundaries.
+2. Foundation authorities establish current identity, access, tenant placement,
+   policy and privacy boundaries; MedhaOS consumes them for the AI envelope.
 3. SastraPDF extracts document content and prepares document actions.
 4. Medha reasons over approved document and enterprise context.
 5. MedhaOS evaluates whether the proposed output or action requires approval.
@@ -39,7 +44,9 @@ For example:
 Each product can be evaluated independently:
 
 - Medha for reasoning, retrieval, context and AI orchestration.
-- MedhaOS for governance, policy, approval, auditability and controlled execution boundaries.
+- MedhaOS for AI permits, budgets, model paths, approval routing, governance
+  history and controlled execution fencing; Audit independently owns immutable
+  attributable receipts.
 - SastraPDF for document intelligence and document workflow operations.
 
 They can also be evaluated together for workflows that require reasoning, governance and document execution in one integrated pattern.

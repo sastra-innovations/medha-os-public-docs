@@ -4,7 +4,11 @@ Controlled execution means AI-assisted actions pass through identity, permission
 
 ## Recommendation Versus Execution
 
-Medha may recommend or propose an action. MedhaOS evaluates identity, role, tenant, policy and approval requirements. An accountable person may approve, edit or reject sensitive actions. The connected enterprise application or SastraPDF performs the actual operation.
+Medha may recommend or propose an action. Foundation authorities establish the
+current identity, access, tenant, policy and privacy facts; MedhaOS evaluates
+and enforces the resulting AI execution envelope. An accountable person may
+approve, edit or reject sensitive actions. The connected enterprise application
+or SastraPDF independently performs the actual operation.
 
 This separation prevents a recommendation from being treated as direct execution authority.
 

@@ -18,7 +18,10 @@ Role-based access control helps map enterprise authority to AI workflow behavior
 - Which actions require approval.
 - Which evidence needs to be retained.
 
-MedhaOS is responsible for governance decisions. Connected enterprise systems still enforce their own data and action controls.
+Identity and Action Access remain the canonical authorities for identity and
+current access. MedhaOS consumes their current results to govern the AI
+execution envelope. Connected enterprise systems still enforce their own data
+and action controls.
 
 ## Resource And Action Scope
 
@@ -30,7 +33,11 @@ Least-privilege access means the workflow exposes only the data, context, model 
 
 ## Zero Trust
 
-Zero Trust treats every AI-assisted request as requiring evaluation of identity, tenant, resource, intended action and policy context. Network location alone should not establish trust. This is an architectural principle, not a certification claim.
+Zero Trust treats every AI-assisted request—and every protected-context
+assembly or dereference—as requiring current evaluation of identity, tenant,
+resource, intended action, purpose and policy context. Network location, a
+past conversation, a citation, a cache entry, a summary or a token should not
+establish trust. This is an architectural principle, not a certification claim.
 
 ## Authentication, Authorization And Execution
 

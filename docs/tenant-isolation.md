@@ -8,7 +8,8 @@ Tenant boundaries may represent separate organizations, business units, teams, p
 
 - Data access.
 - Retrieved context.
-- Persistent memory or workflow state.
+- Persistent memory, local intelligence candidates/adapters, retrieval
+  representations, workflow state and their associated custody keys.
 - Model-path permissions.
 - Approval routing.
 - Audit and observability views.
@@ -19,7 +20,12 @@ Governed requests should carry tenant or workspace context. Without that context
 
 ## Data, Memory And Workflow State
 
-Tenant isolation is not only about source data. It also applies to derived context, previous interactions, workflow state, cache boundaries, approval records and operational evidence.
+Tenant isolation is not only about source data. It also applies to derived
+context, previous interactions, workflow state, cache boundaries, approved
+scope-local learning material, private adapters, evaluation artefacts,
+approval records and operational evidence. The same Medha architecture never
+authorises the sharing of those artefacts across people, organisations,
+Spaces, cells or deployment profiles.
 
 ## Cross-Tenant Risks
 

@@ -1,6 +1,22 @@
 # Auditability And Evidence
 
-Auditability in MedhaOS means preserving enough decision context to support investigation, review and accountability. It should not be interpreted as a regulatory certification claim.
+Auditability in MedhaOS means preserving enough decision context to support
+investigation, review and accountability without treating operational logs as
+proof that an owner effect occurred. It should not be interpreted as a
+regulatory certification claim.
+
+## Three Distinct Histories
+
+- **MedhaOS governance journal:** append-only history of AI permits, budgets,
+  fences, admissions, promotions, limitations, revocations, rollbacks and
+  reconciliation. It is not the system of record for identity, policy,
+  tenancy, privacy or the domain effect.
+- **Audit authority:** independently preserves immutable attributable receipts,
+  integrity checkpoints, gap/impairment linkage and controlled export evidence.
+  It does not rewrite the originating owner result.
+- **Operational telemetry:** traces, metrics, provider signals and diagnostics
+  that help operate the platform. They can aid investigation but are neither an
+  owner receipt nor proof that the audit history is complete.
 
 ## Evidence Areas
 
@@ -19,7 +35,12 @@ Governed AI workflows may need evidence for:
 
 ## Proposed And Executed Action Distinction
 
-Medha may propose an action. MedhaOS evaluates governance requirements. A human reviewer may approve, edit or reject. A connected enterprise application or SastraPDF performs the actual operation. Audit evidence should preserve that distinction so reviewers can see what was recommended and what actually happened.
+Medha may propose an action. Foundation authorities establish the current
+identity, access, placement, policy and privacy facts; MedhaOS evaluates the
+AI execution envelope. A human reviewer may approve, edit or reject. A
+connected enterprise application or SastraPDF performs the actual operation.
+Audit evidence should preserve that distinction so reviewers can see what was
+recommended and what actually happened.
 
 ## Correlation And Traceability
 

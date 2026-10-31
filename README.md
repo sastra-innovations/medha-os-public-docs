@@ -14,12 +14,18 @@ MedhaOS provides the governance and operational control layer in the Sastra prod
 
 | Product or system | Primary role |
 | --- | --- |
-| [MedhaOS](https://sastra.io/products/medhaos) | Identity and authorization boundaries, RBAC, tenant isolation, policy evaluation, approvals, privacy controls, auditability, observability, prompt and model governance, allowed model-path constraints and controlled execution boundaries. |
+| [MedhaOS](https://sastra.io/products/medhaos) | The AI governance and control plane: it consumes current Foundation identity, access, tenancy, policy, privacy, entitlement and Audit authorities to govern AI permits, budgets, model-path constraints, approvals, revocation, promotion, rollback and controlled execution boundaries. It does not replace those authorities. |
 | [Medha](https://sastra.io/products/medha) | Multi-model reasoning, retrieval, persistent context, semantic caching, task-aware model routing, context assembly, workflow intelligence, recommendations and proposed actions. |
 | [SastraPDF](https://sastra.io/products/sastrapdf) | Document ingestion, extraction, document understanding, review, transformation, document operations and governed document workflow actions. |
 | Connected enterprise systems | Systems of record, business applications, workflow destinations and execution surfaces. |
 
-Medha may recommend or propose an action. MedhaOS evaluates identity, role, tenant, policy and approval requirements. An accountable person may approve, edit or reject sensitive actions. The connected enterprise application or SastraPDF performs the actual operation, while MedhaOS provides control and evidence boundaries around it.
+Medha may recommend or propose an action. Foundation authorities establish
+current identity, access, tenant placement, policy and privacy constraints;
+MedhaOS evaluates and enforces the resulting AI execution envelope. An
+accountable person may approve, edit or reject sensitive actions. The connected
+enterprise application or SastraPDF performs the actual operation, while Audit
+independently preserves attributable receipts and MedhaOS preserves its own
+governance history.
 
 ## Governance Capability and Design Areas
 

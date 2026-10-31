@@ -7,7 +7,7 @@ These are representative reference use cases, not organization-specific case stu
 | Area | Description |
 | --- | --- |
 | Business problem | Employees need answers from enterprise knowledge without crossing role, tenant or data boundaries. |
-| MedhaOS role | Evaluate identity, tenant, access policy, output policy and evidence requirements. |
+| MedhaOS role | Consume current Foundation identity/access/tenancy/policy references to evaluate the AI output/action envelope and governance-evidence requirements. |
 | Medha dependency | Retrieve and reason over permitted context. |
 | SastraPDF dependency | Optional, when document sources require extraction or document understanding. |
 | Connected-system role | Provide source records or knowledge repositories. |
@@ -20,7 +20,7 @@ These are representative reference use cases, not organization-specific case stu
 | Area | Description |
 | --- | --- |
 | Business problem | Teams need AI-assisted document actions without allowing unmanaged changes to sensitive files. |
-| MedhaOS role | Evaluate requester authority, policy, approval requirement and execution evidence. |
+| MedhaOS role | Consume current requester-authority and policy references to evaluate the AI permit, approval-routing and governance-evidence envelope. |
 | Medha dependency | Recommend document action or draft next step. |
 | SastraPDF dependency | Perform document ingestion, extraction, transformation or governed document operation. |
 | Connected-system role | Store records, route documents or update workflow status. |
@@ -33,7 +33,7 @@ These are representative reference use cases, not organization-specific case stu
 | Area | Description |
 | --- | --- |
 | Business problem | AI recommendations should adapt to role, policy and workflow risk. |
-| MedhaOS role | Apply policy decisions to allowed context, model paths and next steps. |
+| MedhaOS role | Enforce the AI envelope derived from current Policy, Privacy, access and placement decisions for allowed context, model paths and next steps. |
 | Medha dependency | Reason about the request and propose workflow assistance. |
 | SastraPDF dependency | Optional for document-heavy workflows. |
 | Connected-system role | Provide workflow state and perform approved operations. |
@@ -46,7 +46,7 @@ These are representative reference use cases, not organization-specific case stu
 | Area | Description |
 | --- | --- |
 | Business problem | Multi-tenant or multi-workspace teams need AI assistance without context crossing boundaries. |
-| MedhaOS role | Establish tenant context and govern tenant-scoped data, memory, policy and evidence. |
+| MedhaOS role | Consume Tenancy and Foundation authority to fence the AI route; it does not establish canonical tenant records or own tenant data, memory, policy or Audit truth. |
 | Medha dependency | Reason within the permitted tenant context. |
 | SastraPDF dependency | Optional when tenant-scoped documents are processed. |
 | Connected-system role | Provide tenant-scoped records and workflow destinations. |
@@ -76,7 +76,7 @@ These are representative reference use cases, not organization-specific case stu
 | Medha dependency | Perform task-aware model selection within permitted paths. |
 | SastraPDF dependency | Optional when document context drives task requirements. |
 | Connected-system role | Provide request context and receive approved results. |
-| Conceptual flow | Medha identifies task needs, MedhaOS evaluates model-path policy, Medha reasons through an approved route and evidence is recorded. |
+| Conceptual flow | Medha identifies task needs, Foundation policy/placement/privacy facts constrain the route, MedhaOS evaluates the AI model-path envelope, Medha reasons through an approved route and attributable evidence is recorded. |
 | Governance considerations | Data class, provider boundaries, deployment policy and fallback behavior. |
 | Potential outcome | Model flexibility with clearer governance controls. |
 
@@ -98,7 +98,7 @@ These are representative reference use cases, not organization-specific case stu
 | Area | Description |
 | --- | --- |
 | Business problem | Governance teams need to review why an AI-assisted decision occurred. |
-| MedhaOS role | Preserve request, policy, approval and execution evidence. |
+| MedhaOS role | Preserve its governance history; Audit independently preserves immutable attributable receipts for request, policy, approval and execution evidence. |
 | Medha dependency | Provide reasoning output or recommendation. |
 | SastraPDF dependency | Optional for document-source evidence. |
 | Connected-system role | Provide operation result and record state. |
